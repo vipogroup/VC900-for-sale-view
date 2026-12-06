@@ -191,13 +191,21 @@ main > section + section::after {
     position: relative; width: 100%; aspect-ratio: 4 / 3; max-height: 42vh;
     overflow: hidden; cursor: grab;
     touch-action: pan-y;
-}
     background:
         radial-gradient(80% 80% at 50% 30%, #fff 0%, var(--cream) 60%, var(--ivory) 100%);
 }
 .vp-stage::after {
     content: ''; position: absolute; inset: 0; pointer-events: none;
     box-shadow: inset 0 -40px 50px -30px rgba(28,43,70,.12);
+}
+.vp-stage-media {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    /* tip the product back a bit — the studio shots lean forward */
+    transform: perspective(1100px) rotateX(7deg) rotateZ(-1.6deg);
+    transform-origin: 50% 80%;
 }
 .vp-stage img {
     width: 100%; height: 100%; object-fit: contain; display: block;
