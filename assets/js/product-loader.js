@@ -372,7 +372,7 @@ function updateProductDetails(config) {
 
     const delivery = config.delivery || {};
     const originName = (delivery.origin && delivery.origin.name) || 'באר יעקב';
-    const shipBase = delivery.basePrice != null ? Number(delivery.basePrice) : 400;
+    const shipBase = delivery.basePrice != null ? Number(delivery.basePrice) : 500;
     const shipKm = delivery.includedKm != null ? Number(delivery.includedKm) : 40;
     const shipExtra = delivery.extraPer10Km != null ? Number(delivery.extraPer10Km) : 50;
     const shipEl = document.getElementById('vpShip');
