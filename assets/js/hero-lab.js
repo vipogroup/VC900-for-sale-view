@@ -8,7 +8,7 @@
             label: 'חום',
             images: [
                 { src: 'assets/images/chair-brown-front.jpg', angle: 'חזית' },
-                { src: 'assets/images/chair-brown-hero.jpg', angle: 'תלת רבע' },
+                { src: 'assets/images/chair-brown-hero.jpg', angle: 'חזית ישרה' },
                 { src: 'assets/images/chair-brown-screen.jpg', angle: 'מסך' },
                 { src: 'assets/images/chair-brown-3q.jpg', angle: 'זווית' },
                 { src: 'assets/images/chair-brown-side.jpg', angle: 'פרופיל' },
@@ -21,7 +21,7 @@
             label: 'לבן',
             images: [
                 { src: 'assets/images/chair-white-front.jpg', angle: 'חזית' },
-                { src: 'assets/images/chair-white-hero.jpg', angle: 'תלת רבע' },
+                { src: 'assets/images/chair-white-hero.jpg', angle: 'חזית ישרה' },
                 { src: 'assets/images/chair-white-screen.jpg', angle: 'מסך' },
                 { src: 'assets/images/chair-white-3q.jpg', angle: 'זווית' },
                 { src: 'assets/images/chair-white-side.jpg', angle: 'פרופיל' },
