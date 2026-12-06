@@ -7,26 +7,18 @@
             hex: '#4a2f24',
             label: 'חום',
             images: [
-                { src: 'assets/images/chair-brown-front.jpg', angle: 'חזית' },
-                { src: 'assets/images/chair-brown-hero.jpg', angle: 'חזית ישרה' },
-                { src: 'assets/images/chair-brown-screen.jpg', angle: 'מסך' },
-                { src: 'assets/images/chair-brown-3q.jpg', angle: 'זווית' },
-                { src: 'assets/images/chair-brown-side.jpg', angle: 'פרופיל' },
-                { src: 'assets/images/chair-brown-rear.jpg', angle: 'אחורי' },
-                { src: 'assets/images/chair-brown-lifestyle.jpg', angle: 'בסלון' }
+                { src: 'assets/images/chair-brown-front.jpg?v=upright2', angle: 'חזית' },
+                { src: 'assets/images/chair-brown-hero.jpg?v=upright2', angle: 'חזית ישרה' },
+                { src: 'assets/images/chair-brown-screen.jpg', angle: 'מסך' }
             ]
         },
         {
             hex: '#e8e4dc',
             label: 'לבן',
             images: [
-                { src: 'assets/images/chair-white-front.jpg', angle: 'חזית' },
-                { src: 'assets/images/chair-white-hero.jpg', angle: 'חזית ישרה' },
-                { src: 'assets/images/chair-white-screen.jpg', angle: 'מסך' },
-                { src: 'assets/images/chair-white-3q.jpg', angle: 'זווית' },
-                { src: 'assets/images/chair-white-side.jpg', angle: 'פרופיל' },
-                { src: 'assets/images/chair-white-rear.jpg', angle: 'אחורי' },
-                { src: 'assets/images/features/vc900-panel-dial.jpg', angle: 'שליטה' }
+                { src: 'assets/images/chair-white-front.jpg?v=upright2', angle: 'חזית' },
+                { src: 'assets/images/chair-white-hero.jpg?v=upright2', angle: 'חזית ישרה' },
+                { src: 'assets/images/chair-white-screen.jpg', angle: 'מסך' }
             ]
         }
     ];
