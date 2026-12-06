@@ -203,9 +203,6 @@ main > section + section::after {
     height: 100%;
     display: grid;
     place-items: center;
-    /* tip the product back a bit — the studio shots lean forward */
-    transform: perspective(1100px) rotateX(7deg) rotateZ(-1.6deg);
-    transform-origin: 50% 80%;
 }
 .vp-stage img {
     width: 100%; height: 100%; object-fit: contain; display: block;
