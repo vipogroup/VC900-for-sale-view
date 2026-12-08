@@ -7,8 +7,11 @@
             hex: '#4a2f24',
             label: 'חום',
             images: [
-                { src: 'assets/images/chair-brown-front.jpg?v=upright2', angle: 'חזית' },
-                { src: 'assets/images/chair-brown-hero.jpg?v=upright2', angle: 'חזית ישרה' },
+                { src: 'assets/images/chair-brown-front.jpg?v=upright3', angle: 'חזית' },
+                { src: 'assets/images/chair-brown-hero.jpg?v=upright3', angle: 'חזית ישרה' },
+                { src: 'assets/images/chair-brown-3q.jpg?v=eyelevel1', angle: 'זווית' },
+                { src: 'assets/images/chair-brown-side.jpg?v=eyelevel1', angle: 'פרופיל' },
+                { src: 'assets/images/chair-brown-rear.jpg?v=eyelevel1', angle: 'אחורי' },
                 { src: 'assets/images/chair-brown-screen.jpg', angle: 'מסך' }
             ]
         },
@@ -16,8 +19,11 @@
             hex: '#e8e4dc',
             label: 'לבן',
             images: [
-                { src: 'assets/images/chair-white-front.jpg?v=upright2', angle: 'חזית' },
-                { src: 'assets/images/chair-white-hero.jpg?v=upright2', angle: 'חזית ישרה' },
+                { src: 'assets/images/chair-white-front.jpg?v=upright3', angle: 'חזית' },
+                { src: 'assets/images/chair-white-hero.jpg?v=upright3', angle: 'חזית ישרה' },
+                { src: 'assets/images/chair-white-3q.jpg?v=eyelevel1', angle: 'זווית' },
+                { src: 'assets/images/chair-white-side.jpg?v=eyelevel1', angle: 'פרופיל' },
+                { src: 'assets/images/chair-white-rear.jpg?v=eyelevel1', angle: 'אחורי' },
                 { src: 'assets/images/chair-white-screen.jpg', angle: 'מסך' }
             ]
         }
