@@ -7,24 +7,26 @@
             hex: '#4a2f24',
             label: 'חום',
             images: [
-                { src: 'assets/images/chair-brown-front.jpg?v=upright3', angle: 'חזית' },
-                { src: 'assets/images/chair-brown-hero.jpg?v=upright3', angle: 'חזית ישרה' },
-                { src: 'assets/images/chair-brown-3q.jpg?v=eyelevel1', angle: 'זווית' },
-                { src: 'assets/images/chair-brown-side.jpg?v=eyelevel1', angle: 'פרופיל' },
-                { src: 'assets/images/chair-brown-rear.jpg?v=eyelevel1', angle: 'אחורי' },
-                { src: 'assets/images/chair-brown-screen.jpg', angle: 'מסך' }
+                { src: 'assets/images/chair-brown-hero.jpg?v=orig1', angle: 'תלת רבע' },
+                { src: 'assets/images/chair-brown-front.jpg?v=orig1', angle: 'חזית' },
+                { src: 'assets/images/chair-brown-screen.jpg', angle: 'מסך' },
+                { src: 'assets/images/chair-brown-3q.jpg?v=orig1', angle: 'זווית' },
+                { src: 'assets/images/chair-brown-side.jpg?v=orig1', angle: 'פרופיל' },
+                { src: 'assets/images/chair-brown-rear.jpg?v=orig1', angle: 'אחורי' },
+                { src: 'assets/images/chair-brown-lifestyle.jpg', angle: 'בסלון' }
             ]
         },
         {
             hex: '#e8e4dc',
             label: 'לבן',
             images: [
-                { src: 'assets/images/chair-white-front.jpg?v=upright3', angle: 'חזית' },
-                { src: 'assets/images/chair-white-hero.jpg?v=upright3', angle: 'חזית ישרה' },
-                { src: 'assets/images/chair-white-3q.jpg?v=eyelevel1', angle: 'זווית' },
-                { src: 'assets/images/chair-white-side.jpg?v=eyelevel1', angle: 'פרופיל' },
-                { src: 'assets/images/chair-white-rear.jpg?v=eyelevel1', angle: 'אחורי' },
-                { src: 'assets/images/chair-white-screen.jpg', angle: 'מסך' }
+                { src: 'assets/images/chair-white-hero.jpg?v=orig1', angle: 'תלת רבע' },
+                { src: 'assets/images/chair-white-front.jpg?v=orig1', angle: 'חזית' },
+                { src: 'assets/images/chair-white-screen.jpg', angle: 'מסך' },
+                { src: 'assets/images/chair-white-3q.jpg?v=orig1', angle: 'זווית' },
+                { src: 'assets/images/chair-white-side.jpg?v=orig1', angle: 'פרופיל' },
+                { src: 'assets/images/chair-white-rear.jpg?v=orig1', angle: 'אחורי' },
+                { src: 'assets/images/features/vc900-panel-dial.jpg', angle: 'שליטה' }
             ]
         }
     ];
@@ -32,7 +34,7 @@
     var FADE_MS = 650;
     var RESUME_MS = 0;
     var REDUCED_MOTION = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var currentSrc = COLORS[0].images[0].src; // front view first — more level
+    var currentSrc = COLORS[0].images[0].src;
     var galleryCtrl = null;
 
     function initGallery() {
